@@ -29,3 +29,11 @@ export function formatDate(timestamp) {
 	const date = new Date(timestamp);
 	return new Intl.DateTimeFormat('ru-RU').format(date);
 }
+
+export function scrollContent(e) {
+	e.preventDefault();
+	this.scrollBy({
+		left: e.deltaY,
+		behavior: 'smooth',
+	});
+}

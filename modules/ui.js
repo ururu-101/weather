@@ -10,7 +10,9 @@ const contentBlock = document.querySelector('.content'),
 	visibility = contentBlock.querySelector('.indicators__item-visibility'),
 	imgInContent = contentBlock.querySelector('.weather__img'),
 	cityInContent = contentBlock.querySelector('.weather__city');
-
+export let multiDayForecastContainer = document.querySelector(
+	'.multiDayForecastContainer'
+);
 export function renderBlock(data) {
 	realTemp.innerHTML = `${roundTemperature(data.main.temp)}°`;
 	feelsTemp.innerHTML = `Feels like: ${roundTemperature(
@@ -39,9 +41,6 @@ export function showContentOrError(value) {
 }
 
 export function renderForecastList(data) {
-	let multiDayForecastContainer = document.querySelector(
-		'.multiDayForecastContainer'
-	);
 	try {
 		const weatherData = [...data.list];
 		multiDayForecastContainer.innerHTML = '';

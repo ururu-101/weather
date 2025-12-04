@@ -4,7 +4,6 @@
 	box-sizing: border-box;
 	font-family: Arial, Helvetica, sans-serif;
 }
-
 .app {
 	width: 610px;
 	background-color: #afd8ec;
@@ -14,7 +13,6 @@
 	border: 2px solid #4890c4;
 	padding: 15px;
 }
-
 .form {
 	display: flex;
 	justify-content: space-around;
@@ -26,19 +24,15 @@
 }
 .form__input {
 	outline: none;
-
 	width: 100%;
 	height: 30px;
 	font-size: 16px;
 	border: none;
-
 	background-color: #afd8ec;
 }
-
 .form__img {
 	width: 22px;
 }
-
 .form__btn {
 	border: none;
 	background-color: #afd8ec;
@@ -55,7 +49,6 @@
 	gap: 15px;
 	margin-top: 10px;
 }
-
 .weather {
 	color: white;
 	background-color: #5da2ed;
@@ -68,7 +61,6 @@
 	margin-top: 5px;
 	border-radius: 10px;
 }
-
 .not__found {
 	height: 100%;
 	display: none;
@@ -80,29 +72,23 @@
 		width: 100px;
 	}
 }
-
 .weather__main {
 	display: block;
 }
-
 .weather__content {
 	font-size: 60px;
 	display: flex;
 	justify-content: space-between;
 }
-
 .weather__temperature-real {
 	cursor: pointer;
 }
-
 .weather__temperature-feels {
 	font-size: 14px;
 }
-
 .weather__img {
 	width: 65px;
 }
-
 .indicators {
 	margin-top: 20px;
 	font-size: 12px;
@@ -115,7 +101,6 @@
 		max-width: 20px;
 	}
 }
-
 .indicators__item {
 	width: 80px;
 	border: 1px solid white;
@@ -128,7 +113,6 @@
 	border-radius: 6px;
 	text-align: center;
 }
-
 .weather__wrapper {
 	display: flex;
 	justify-content: space-between;
@@ -142,13 +126,11 @@
 		height: 20px;
 	}
 }
-
 .divider {
 	width: 100%;
 	height: 1px;
 	background-color: #fff;
 }
-
 .multiDayForecastContainer {
 	overflow-x: auto;
 	white-space: nowrap;
@@ -164,7 +146,6 @@
 	border-radius: 10px;
 	font-size: 12px;
 }
-
 .multiDayForecastContainer__item {
 	display: inline-block;
 	margin: 0 2px;
@@ -173,7 +154,6 @@
 	width: 49%;
 	padding: 5px;
 }
-
 .wrapper {
 	display: flex;
 	justify-content: space-between;
@@ -182,17 +162,14 @@
 	display: flex;
 	justify-content: space-between;
 }
-
 .wrapper-content {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 }
-
 .wrapper-content img {
 	width: 50px;
 }
-
 .locations {
 	margin-top: 5px;
 	padding: 5px;
@@ -201,12 +178,10 @@
 	border-radius: 10px;
 	color: rgb(0, 0, 0);
 }
-
 .locations__title {
 	padding: 10px 10px 0px 10px;
 	border-radius: 10px;
 }
-
 .locations__favourites {
 	list-style: none;
 	margin-top: 5px;
@@ -216,7 +191,6 @@
 		height: 22px;
 	}
 }
-
 .locations__favourites-item {
 	display: flex;
 	justify-content: space-between;
@@ -229,7 +203,6 @@
 	display: flex;
 	align-items: center;
 }
-
 .locations__favourites-item:hover {
 	background-color: #87cced;
 }

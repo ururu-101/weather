@@ -4,13 +4,15 @@ import {
 	getCitiesFromLocalStorage,
 	updateFavouriteCities,
 } from '../modules/localStorage.js';
-import { checkForMatches } from '../modules/helpers.js';
+import { checkForMatches, scrollContent } from '../modules/helpers.js';
 import {
 	buildCityItem,
 	renderListCity,
 	findCity,
 	deleteItem,
 } from '../modules/favorites.js';
+import { multiDayForecastContainer } from '../modules/ui.js';
+
 export const form = document.querySelector('.form'),
 	contentBlock = document.querySelector('.content'),
 	cityInContent = contentBlock.querySelector('.weather__city'),
@@ -21,6 +23,7 @@ export const form = document.querySelector('.form'),
 updateUI();
 form.addEventListener('submit', handleFormSubmit);
 btnFavourite.addEventListener('click', handleAddFavourite);
+multiDayForecastContainer.addEventListener('wheel', scrollContent);
 wrapperFavouritesCities.addEventListener('click', processFavouriteItem);
 
 function handleFormSubmit(e) {

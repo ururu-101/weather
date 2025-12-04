@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="app">
+			<form class="form" class="form" action="">
+				<input class="form__input" placeholder="Enter the city" type="text" />
+
+				<button class="form__btn">
+					<img class="form__img" src="img/search.svg" alt="" />
+				</button>
+			</form>
+			<div class="content">
+				<div class="weather">
+					<div class="not__found">
+						<img class="not__found-img" src="img/error-404.svg" alt="" />
+						<div class="not__found-text">City not found</div>
+					</div>
+					<div class="weather__main">
+						<div class="weather__wrapper">
+							<div class="weather__city"></div>
+							<button class="weather__favorite-btn">
+								<img src="img/favourite.svg" alt="" />
+							</button>
+						</div>
+						<div class="divider"></div>
+						<div class="weather__content">
+							<div class="weather__content-item">
+								<div class="weather__temperature-real"></div>
+								<div class="weather__temperature-feels"></div>
+							</div>
+							<div class="weather__content-item">
+								<img src="" alt="" class="weather__img" />
+							</div>
+						</div>
+						<div class="indicators">
+							<div class="indicators__item">
+								<img
+									src="img/indicators/sunrise.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Sunrise</div>
+								<div class="indicators__item-sunrise">*</div>
+							</div>
+							<div class="indicators__item">
+								<img
+									src="img/indicators/wind.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Wind</div>
+								<div class="indicators__item-wind">*</div>
+							</div>
+							<div class="indicators__item">
+								<img
+									src="img/indicators/humidity.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Humidity</div>
+								<div class="indicators__item-humidity">*</div>
+							</div>
+							<div class="indicators__item">
+								<img
+									src="img/indicators/sunset.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Sunset</div>
+								<div class="indicators__item-sunset">*</div>
+							</div>
+							<div class="indicators__item">
+								<img
+									src="img/indicators/pressure.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Pressure</div>
+								<div class="indicators__item-pressure">*</div>
+							</div>
+							<div class="indicators__item">
+								<img
+									src="img/indicators/visibility.svg"
+									alt=""
+									class="indicators__item-img"
+								/>
+								<div class="indicators__item-text">Visibility</div>
+								<div class="indicators__item-visibility">*</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="locations">
+					<div class="locations__title">Added Locations:</div>
+					<ul class="locations__favourites"></ul>
+				</div>
+			</div>
+		</div>
+		<script type="module" src="js/main.js"></script>
+	</body>
+</html>
